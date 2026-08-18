@@ -2,8 +2,6 @@
 node_modules/
 
 # Environment variables
-.env
-.env.*
 !.env.example
 
 # Build output
@@ -22,7 +20,6 @@ pnpm-debug.log*
 Thumbs.db
 
 # IDE
-.vscode/
 .idea/
 
 # Testing / coverage
@@ -31,3 +28,4 @@ coverage/
 # Temporary files
 *.tmp
 *.temp
+config.bat
